@@ -1,6 +1,7 @@
 Welcome to the java wiki!
 
 ## Java
+[Stephen Colebourne's blog](http://blog.joda.org/)
 
 ## WebServices
 
@@ -8,9 +9,22 @@ Welcome to the java wiki!
 
 ## J2EE Architecture
 [Java EE Overview](http://www.oracle.com/technetwork/java/javaee/overview/index.html)
+
 [Java EE Wikipedia](https://en.wikipedia.org/wiki/Java_Platform,_Enterprise_Edition)
 
-## Design Patterns
+[Java EE Versions](https://en.wikipedia.org/wiki/Java_EE_version_history#Java_EE_7_.28June_12.2C_2013.29)
+
+## [Design Patterns](https://sourcemaking.com/design_patterns)
+[Wikipedia](https://en.wikipedia.org/wiki/Software_design_pattern)
+
+### Creational
+
+### Structural
+
+### Behavioral
+
+### Other
+Self-Inflicted Wound Pattern - Venkat Subramaniam
 
 ## OOP
 
@@ -20,19 +34,49 @@ Welcome to the java wiki!
 
 ## SQL Developer
 
-## JSP/EJB/Struts/Ant/Gradle
+## JSP/Struts/Ant/Gradle
 
-## Spring/JSF/JMS/XML
+## Enterprise Java Beans (EJB)
+EJB stands for Enterprise Java Beans. EJB is an essential part of a J2EE platform. J2EE platform have component based architecture to provide multi-tiered, distributed and highly transactional features to enterprise level applications.
+
+EJB provides an architecture to develop and deploy component based enterprise applications considering robustness, high scalability and high performance. An EJB application can be deployed on any of the application server compliant with J2EE 1.3 standard specification. 
+
+[EJB Tutorial](http://www.tutorialspoint.com/ejb/)
+
+## Spring
+
+## [Java Server Faces JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html)
+
+## [Java Message Service JMS](http://docs.oracle.com/javaee/6/tutorial/doc/bncdq.html)
+
+## XML
 
 ## WebSphere Application Development
 
 ## JDeveloper
 
-## CXF, Camel, MQ, JDBC, FTP
+## [Apache CXF: An Open-Source Services Framework](http://cxf.apache.org/)
+Apache CXF is an open source services framework. CXF helps you build and develop services using frontend programming APIs, like JAX-WS and JAX-RS. These services can speak a variety of protocols such as SOAP, XML/HTTP, RESTful HTTP, or CORBA and work over a variety of transports such as HTTP, JMS or JBI.
 
-## ESP Working/Architecting
+## [Apache Camel](http://camel.apache.org/)
+Camel empowers you to define routing and mediation rules in a variety of domain-specific languages, including a Java-based Fluent API, Spring or Blueprint XML Configuration files, and a Scala DSL. This means you get smart completion of routing rules in your IDE, whether in a Java, Scala or XML editor.
 
-## Essiembre J2EE Scheduler
+## [Message Queue MQ] (https://en.wikipedia.org/wiki/Message_queue)
+In computer science, message queues and mailboxes are software-engineering components used for inter-process communication (IPC), or for inter-thread communication within the same process. They use a queue for messaging – the passing of control or of content. Group communication systems provide similar kinds of functionality.
+
+The message queue paradigm is a sibling of the publisher/subscriber pattern, and is typically one part of a larger message-oriented middleware system. Most messaging systems support both the publisher/subscriber and message queue models in their API, e.g. Java Message Service (JMS).
+
+## JDBC
+
+## FTP
+
+## [Enterprise Service Bus ESB](https://en.wikipedia.org/wiki/Enterprise_service_bus)
+An enterprise service bus (ESB) is implementing a communication system between mutually interacting software applications in a service-oriented architecture (SOA).
+
+[Apache Synapse ESB](https://synapse.apache.org/)
+
+## Job Scheduler
+### Essiembre J2EE Scheduler
 
 ## Dynamic Java
 
