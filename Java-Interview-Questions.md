@@ -1,0 +1,25 @@
+1. Can we override static methods in Java?
+2. Difference between creating string using new() and string literal?
+3. What happens if we don't override equals() and hashCode()?
+4. Can you access non-static variable from static context?
+5. What happens if you execute return statement or System.exit() in try or catch block? Will the finally block execute?
+6. Can you access non-static variable from static method?
+7. What is immutable class and how to write immutable class in Java?
+8. How to create deadlock condition is servlets?
+9. Can we call destroy() method inside init() method?
+10. Difference between servlet config and servlet context?
+11. Explain servlet lifecycle
+12. Explain jsp life cycle
+13. Difference between include directive and include action in jsp
+14. How to handle runtime exceptions in JSP
+15. What is POM?
+16. Explain Maven build life cycle
+17. What is local repository, central repository, and remote repository?
+18. What are Maven profiles?
+19. What is IOC
+20. What is dependency injection
+21. Difference between bean factory and application context?
+22. Difference between JDBC and hibernate
+23. Explain hibernate object lifecycle
+24. Difference between get() and load() in hibernate
+25. Is sessionfactory a thread safe object?
