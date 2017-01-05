@@ -16,7 +16,8 @@ Java Flight Recorder and Java Mission Control together create a complete tool ch
 ## [WebServices](https://en.wikipedia.org/wiki/Web_service)
 A Web service is a service offered by an electronic device to another electronic device, communicating with each other via the World Wide Web.
 
-
+## [Microservices](https://en.wikipedia.org/wiki/Microservices)
+Microservices is a specialisation of an implementation approach for service-oriented architectures (SOA) used to build flexible, independently deployable software systems. Services in a microservice architecture (MSA) are processes that communicate with each other over a network in order to fulfill a goal. These services use technology-agnostic protocols. The microservices approach is a first realisation of SOA that followed the introduction of DevOps and is becoming more popular for building continuously deployed systems.
 
 ## [Service Oriented Architecture SOA] (https://en.wikipedia.org/wiki/Service-oriented_architecture)
 A service-oriented architecture (SOA) is a style of software design where services are provided to the other components by application components, through a communication protocol over a network. The basic principles of service oriented architecture are independent of vendors, products and technologies.[1] A service is a discrete unit of functionality that can be accessed remotely and acted upon and updated independently, such as retrieving a credit card statement online.
