@@ -1,7 +1,17 @@
 Welcome to the java wiki!
 
 ## Java
+[Java Version Detect](https://www.java.com/en/download/installed.jsp?detect=jre&try=1)
+
+Java Flight Recorder and Java Mission Control together create a complete tool chain to continuously collect low level and detailed runtime information enabling after-the-fact incident analysis. 
+
+**Java Flight Recorder** is a profiling and event collection framework built into the Oracle JDK. It allows Java administrators and developers to gather detailed low level information about how the Java Virtual Machine (JVM) and the Java application are behaving. 
+
+**Java Mission Control** is an advanced set of tools that enables efficient and detailed analysis of the extensive of data collected by Java Flight Recorder. The tool chain enables developers and administrators to collect and analyze data from Java applications running locally or deployed in production environments.
+
 [Stephen Colebourne's blog](http://blog.joda.org/)
+
+[10 Free Java Books](http://www.java67.com/2013/11/10-free-java-programing-books-download-PDF-HTML.html)
 
 ## WebServices
 
