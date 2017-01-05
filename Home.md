@@ -113,7 +113,12 @@ Self-Inflicted Wound Pattern - Venkat Subramaniam
 
 ## SQL Developer
 
-## JSP/Struts/Ant/Gradle
+## JSP/Struts
+
+## [Ant/Maven/Gradle](https://technologyconversations.com/2014/06/18/build-tools/)
+In the beginning there was Make as the only build tool available. Later on it was improved with GNU Make. However, since then our needs increased and, as a result, build tools evolved.
+
+Ant was the first among “modern” build tools. In many aspects it is similar to Make. It was released in 2000 and in a short period of time became the most popular build tool for Java projects. It has very low learning curve thus allowing anyone to start using it without any special preparation. It is based on procedural programming idea.
 
 ## Enterprise Java Beans (EJB)
 EJB stands for Enterprise Java Beans. EJB is an essential part of a J2EE platform. J2EE platform have component based architecture to provide multi-tiered, distributed and highly transactional features to enterprise level applications.
