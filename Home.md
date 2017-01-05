@@ -14,6 +14,8 @@ Java Flight Recorder and Java Mission Control together create a complete tool ch
 [10 Free Java Books](http://www.java67.com/2013/11/10-free-java-programing-books-download-PDF-HTML.html)
 
 ## WebServices
+A Web service is a service offered by an electronic device to another electronic device, communicating with each other via the World Wide Web.
+[Wikipedia](https://en.wikipedia.org/wiki/Web_service)
 
 ## [Service Oriented Architecture SOA] (https://en.wikipedia.org/wiki/Service-oriented_architecture)
 A service-oriented architecture (SOA) is a style of software design where services are provided to the other components by application components, through a communication protocol over a network. The basic principles of service oriented architecture are independent of vendors, products and technologies.[1] A service is a discrete unit of functionality that can be accessed remotely and acted upon and updated independently, such as retrieving a credit card statement online.
