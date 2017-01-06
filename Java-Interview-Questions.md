@@ -1,11 +1,12 @@
 1. Can we override static methods in Java?
 
-Static methods cannot be overridden because method overriding only occurs in the context of dynamic (i.e. runtime) lookup of methods. Static methods (by their name) are looked up statically (i.e. at compile-time). Method overriding happens in the type of subtype polymorphism that exists in languages like Java and C++.
+    Static methods cannot be overridden because method overriding only occurs in the context of dynamic (i.e. runtime) lookup of methods. Static methods (by their name) are looked up statically (i.e. at compile-time). Method overriding happens in the type of subtype polymorphism that exists in languages like Java and C++.
 
 2. Difference between creating string using new() and string literal?
-When you create String object using new() operator, it always create a new object in heap memory. 
 
-On the other hand, if you create object using String literal syntax e.g. "Java", it may return an existing object from String pool (a cache of String object in Perm gen space, which is now moved to heap space in recent Java release), if it's already exists. Otherwise it will create a new string object and put in string pool for future re-use.
+    When you create String object using new() operator, it always create a new object in heap memory. 
+
+    On the other hand, if you create object using String literal syntax e.g. "Java", it may return an existing object from String pool (a cache of String object in Perm gen space, which is now moved to heap space in recent Java release), if it's already exists. Otherwise it will create a new string object and put in string pool for future re-use.
 
 Read more: http://www.java67.com/2014/08/difference-between-string-literal-and-new-String-object-Java.html#ixzz4UueGFuCp
 
