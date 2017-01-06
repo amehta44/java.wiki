@@ -35,40 +35,6 @@
     * The class is final so we cannot create the subclass.
     * There is no setter methods i.e. we have no option to change the value of the instance variable.
 
-8. How to create deadlock condition is servlets?
-
-    [Deadlock](https://en.wikipedia.org/wiki/Deadlock)
-
-9. Can we call destroy() method inside init() method?
-
-    destroy() gets executed and the initialization process continues. It is a trick question in servlets interview.
-
-    In java servlet, destroy() is not supposed to be called by the programmer. But, if it is invoked, it gets executed. The implicit question is, will the servlet get destroyed? No, it will not. destroy() method is not supposed to and will not destroy a java servlet. Don’t get confused by the name. It should have been better, if it was named onDestroy().
-
-    The meaning of destroy() in java servlet is, the content gets executed just before when the container decides to destroy the servlet. But if you invoke the destroy() method yourself, the content just gets executed and then the respective process continues. With respective to this question, the destroy() gets executed and then the servlet initialization gets completed.
-
-    Have a look at this java servlet interview question: [Servlet Life Cycle](http://javapapers.com/servlet-interview-questions/servlet-life-cycle-explain/) – Explain, it might help you to understand better.
-
-10. Difference between servletconfig and servletcontext?
-
-    The ServletConfig parameters are specified for a particular servlet and are unknown to other servlets. It is used for intialising purpose. The ServletContext parameters are specified for an entire application outside of any particular servlet and are available to all the servlets within that application.
-
-11. Explain servlet lifecycle
-
-    [Servlet Life Cycle](http://javapapers.com/servlet-interview-questions/servlet-life-cycle-explain/)
-
-12. Explain jsp life cycle
-
-    [JSP Life Cycle](https://www.tutorialspoint.com/jsp/jsp_life_cycle.htm)
-
-13. Difference between include directive and include action in jsp
-
-    [Difference](http://beginnersbook.com/2013/12/difference-between-include-directive-and-include-tag-in-jsp/)
-
-14. How to handle runtime exceptions in JSP
-
-    [Runtime Exceptions](https://www.tutorialspoint.com/jsp/jsp_exception_handling.htm)
-
 15. What is POM?
 
     A Project Object Model or POM is the fundamental unit of work in Maven. It is an XML file that contains information about the project and configuration details used by Maven to build the project. It contains default values for most projects.
