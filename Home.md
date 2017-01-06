@@ -121,9 +121,11 @@ In the beginning there was Make as the only build tool available. Later on it wa
 Ant was the first among “modern” build tools. In many aspects it is similar to Make. It was released in 2000 and in a short period of time became the most popular build tool for Java projects. It has very low learning curve thus allowing anyone to start using it without any special preparation. It is based on procedural programming idea.
 
 ## Enterprise Java Beans (EJB)
-EJB stands for Enterprise Java Beans. EJB is an essential part of a J2EE platform. J2EE platform have component based architecture to provide multi-tiered, distributed and highly transactional features to enterprise level applications.
+EJB is an essential part of a J2EE platform. J2EE platform have component based architecture to provide multi-tiered, distributed and highly transactional features to enterprise level applications.
 
 EJB provides an architecture to develop and deploy component based enterprise applications considering robustness, high scalability and high performance. An EJB application can be deployed on any of the application server compliant with J2EE 1.3 standard specification. 
+
+![Enterprise Java Beans](http://mindprod.com/image/jgloss/ejb.png)
 
 [EJB Tutorial](http://www.tutorialspoint.com/ejb/)
 
